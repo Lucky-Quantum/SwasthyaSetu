@@ -264,8 +264,8 @@ export default function LandingPage({
             {t("landing.badge")}
           </span>
 
-          <div className="sih-context-badge" aria-label="Smart India Hackathon problem statement">
-            <span>SIH 2026</span>
+          <div className="IITP-context-badge" aria-label="Smart India Hackathon problem statement">
+            <span>IITP 2026</span>
             <b>PS HACK N TECH</b>
             <span>MedTech / HealthTech • Software</span>
           </div>
