@@ -9512,7 +9512,7 @@ button:focus-visible {
 }
 
 /* =========================================================
-   SIH 2026 / PS HACK N TECH REFINEMENTS + MISSING PAGE STYLES
+   IITP 2026 / PS HACK N TECH REFINEMENTS + MISSING PAGE STYLES
    Appended intentionally so existing role pages keep their
    original visual language while previously unstyled modules
    become presentation-ready.
@@ -9521,7 +9521,7 @@ button:focus-visible {
 /* Offline-friendly font fallback: the prototype should remain fully usable
    when the presentation laptop has no internet connection. */
 
-.sih-context-badge {
+.IITP-context-badge {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
@@ -9537,12 +9537,12 @@ button:focus-visible {
   box-shadow: 0 6px 18px rgba(29, 91, 143, .05);
 }
 
-.sih-context-badge span:first-child,
-.sih-context-badge b {
+.IITP-context-badge span:first-child,
+.IITP-context-badge b {
   color: #0d4f9e;
 }
 
-.sih-context-badge b {
+.IITP-context-badge b {
   padding: 3px 7px;
   border-radius: 999px;
   background: #eaf3ff;
@@ -10159,7 +10159,7 @@ button:focus-visible {
 }
 
 @media (max-width: 760px) {
-  .sih-context-badge {
+  .IITP-context-badge {
     border-radius: 14px;
   }
 
