@@ -4,7 +4,7 @@
 
 ### Integrated Rural Care Continuity & Referral Coordination Platform
 
-**Smart India Hackathon 2026 · Problem Statement SIH26133 · Team QuantumShift_IITP**
+**Smart India Hackathon 2026 · Problem Statement HACK N TECH · Team QuantumShift_IITP**
 
 SwasthyaSetu is a healthcare-workflow prototype focused on a critical gap in rural and underserved communities: care can become fragmented as a patient moves between frontline workers, primary-care facilities, specialists, diagnostics, treatment, and follow-up.
 
@@ -240,7 +240,7 @@ If a real emergency may be occurring, users must follow local emergency procedur
 
 - **Project:** SwasthyaSetu — Integrated Rural Care Continuity & Referral Coordination Platform
 - **Hackathon:** Smart India Hackathon 2026
-- **Problem Statement:** SIH26133 — Accessibility and Quality of Public Healthcare Services, particularly in rural and underserved areas
+- **Problem Statement:** HACK N TECH — Accessibility and Quality of Public Healthcare Services, particularly in rural and underserved areas
 - **Team:** QuantumShift_IITP
 - **Team ID:** 169345
 
