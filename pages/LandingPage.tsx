@@ -266,7 +266,7 @@ export default function LandingPage({
 
           <div className="sih-context-badge" aria-label="Smart India Hackathon problem statement">
             <span>SIH 2026</span>
-            <b>PS SIH26133</b>
+            <b>PS HACK N TECH</b>
             <span>MedTech / HealthTech • Software</span>
           </div>
 
