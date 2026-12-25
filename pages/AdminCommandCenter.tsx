@@ -648,7 +648,7 @@ export default function AdminCommandCenter({
             <ShieldCheck size={16} />
             <span>
               <strong>Prototype mode:</strong> dashboard metrics outside the
-              live referral store are synthetic demo data for SIH presentation.
+              live referral store are synthetic demo data for IITP presentation.
             </span>
           </div>
 
