@@ -1,3 +1,4 @@
+#IITP2026
 # SwasthyaSetu
 <img width="1672" height="940" alt="banner" src="https://github.com/user-attachments/assets/ec9a4c75-7207-4b7c-9a4e-7c55a30979d5" />
 
@@ -247,5 +248,3 @@ If a real emergency may be occurring, users must follow local emergency procedur
 ---
 
 **SwasthyaSetu — Connect. Coordinate. Continue.**
-
-IITP test
