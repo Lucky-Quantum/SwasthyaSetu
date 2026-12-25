@@ -186,7 +186,7 @@
         "password": "Password",
         "passwordPlaceholder": "Enter your password",
         "secureAccess": "SECURE ACCESS",
-        "securityNote": "Role-based access is simulated for the SIH prototype. Production auth will use verified credentials and secure sessions.",
+        "securityNote": "Role-based access is simulated for the IITP prototype. Production auth will use verified credentials and secure sessions.",
         "demoNote": "Hackathon demo mode • no real patient credentials are processed.",
         "demoButton": "Continue with Demo Account"
     },
